@@ -7,8 +7,8 @@ has been tested on its own. The REDCap side (`XlsxGenerator.php`, `generate.php`
 on a development REDCap server and review by your REDCap administrators before production use.
 
 ## Making a template
-1. In Excel, type field names in curly braces in any cell, e.g. `{ptfnamescp}`, alone or inside
-   other text ("Patient: {ptfnamescp} {ptlnamescp}"). Works on every sheet.
+1. In Excel, type field names in curly braces in any cell, alone or inside
+   other text. Works on every sheet.
 2. Choice fields (radio, dropdown, yes/no) print their labels. Checkbox fields print the checked
    options joined with commas.
 3. A blank field prints nothing. A name that is not a field in the project is left as typed.
