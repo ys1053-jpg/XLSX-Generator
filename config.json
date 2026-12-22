@@ -1,0 +1,18 @@
+{
+  "name": "Excel Generator",
+  "namespace": "GU\\XlsxGenerator",
+  "description": "Fills an Excel (.xlsx) template with one record's data. Type {field_name} in any cell; it is replaced with that field's value (choice fields show their labels).",
+  "framework-version": 14,
+  "authors": [
+    { "name": "TODO: your name", "email": "TODO@georgetown.edu", "institution": "Georgetown University" }
+  ],
+  "links": {
+    "project": [
+      { "name": "Generate Excel", "icon": "fas fa-file-excel", "url": "generate.php", "show-header-and-footer": false }
+    ]
+  },
+  "project-settings": [
+    { "key": "xlsx_template", "name": "Excel template (.xlsx) with {field_name} placeholders", "type": "file", "required": true }
+  ],
+  "compatibility": { "redcap-version-min": "13.0.0", "php-version-min": "7.4.0" }
+}
